@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **ビジネス上の意味を、モデル、エージェント、データベース、ベンダーの間で持ち運べるようにする、軽量で実行可能なセマンティック契約ツールキット。**

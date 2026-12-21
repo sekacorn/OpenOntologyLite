@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **비즈니스 의미를 모델, 에이전트, 데이터베이스, 벤더 사이에서 이식 가능하게 만드는 가볍고 실행 가능한 시맨틱 계약 도구.**

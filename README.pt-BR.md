@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <strong>Português (Brasil)</strong> ·
   <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Kit leve e executável de contratos semânticos para tornar o significado de negócio portável entre modelos, agentes, bancos de dados e fornecedores.**

@@ -1,6 +1,6 @@
 # OpenOntologyLite
 
-**English** · [简体中文](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.zh-CN.md) · [日本語](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.ja.md) · [한국어](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.ko.md) · [Español](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.es.md) · [Português (Brasil)](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.pt-BR.md) · [Français](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.fr.md) · [Deutsch](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.de.md)
+**English** · [简体中文](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.zh-CN.md) · [日本語](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.ja.md) · [한국어](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.ko.md) · [Español](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.es.md) · [Português (Brasil)](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.pt-BR.md) · [Français](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.fr.md) · [Deutsch](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.de.md) · [العربية](https://github.com/sekacorn/OpenOntologyLite/blob/main/README.ar.md)
 
 OpenOntologyLite is a lightweight, executable semantic-contract toolkit for defining and
 validating organizational entities, relationships, actions, permissions, and AI workloads

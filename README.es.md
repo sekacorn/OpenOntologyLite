@@ -8,7 +8,8 @@
   <strong>Español</strong> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Kit ligero y ejecutable de contratos semánticos para que el significado de negocio sea portable entre modelos, agentes, bases de datos y proveedores.**

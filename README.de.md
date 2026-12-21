@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <strong>Deutsch</strong>
+  <strong>Deutsch</strong> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Ein schlankes, ausführbares Werkzeug für semantische Verträge, das fachliche Bedeutung zwischen Modellen, Agenten, Datenbanken und Anbietern portabel macht.**
